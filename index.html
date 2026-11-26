@@ -181,7 +181,9 @@
   .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; box-shadow: var(--shadow); }
   .card h3 { font-family: var(--font-display); font-size: 1.02rem; margin: 0 0 10px; display: flex; align-items: center; gap: 8px; }
   .chip { font-size: .66rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; padding: 3px 8px; border-radius: 6px; }
+  .chip.up { background: var(--up-soft); color: var(--up); }
   .chip.down { background: var(--down-soft); color: var(--down); }
+  .infobox { background: var(--warn-soft); border: 1px solid color-mix(in srgb, var(--warn) 30%, var(--border)); border-radius: 12px; padding: 13px 15px; font-size: .86rem; color: var(--fg-muted); line-height: 1.55; }
   .chip.warn { background: var(--warn-soft); color: var(--warn); }
   .card ul { margin: 0; padding-left: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; }
   .card li { display: flex; gap: 9px; font-size: .9rem; }
@@ -330,6 +332,49 @@
       </div>
     </div>
     <p style="font-size:.72rem;color:var(--fg-faint);margin:10px 2px 0">ราคาปิด 25 พ.ย. · บางค่าเป็นค่าประมาณจากหลายแหล่ง</p>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">ระดับราคาอ้างอิง · หุ้นเด่น 5 ตัว</h2>
+    <div class="infobox" style="margin:0 0 14px">ℹ️ ตัวเลขข้างล่างเป็น <b>ข้อมูลอ้างอิงทางเทคนิค ไม่ใช่คำแนะนำให้ซื้อหรือขาย</b> — "แนวรับ/แนวต้านอ้างอิง" ใช้ช่วงราคา 52 สัปดาห์ (ต่ำสุด–สูงสุด) เป็นกรอบกว้าง ราคาล่าสุดเป็นค่าที่ตรวจได้ล่าสุดจากหลายแหล่ง (ไม่ใช่ราคาปิดวันที่ 25 พ.ย. ที่ยืนยันแล้ว) ควรตรวจราคาสดกับโบรกเกอร์ก่อนตัดสินใจเสมอ</div>
+    <div class="cards">
+      <div class="card">
+        <h3>HPQ · HP Inc. <span class="chip up">+11.49%</span></h3>
+        <div class="data-row"><span>ราคาล่าสุด (≈23 พ.ย.)</span><span class="rv">≈ $28.90</span></div>
+        <div class="data-row"><span>แนวรับอ้างอิง (ต่ำ 52 สัปดาห์)</span><span class="rv">$17.56</span></div>
+        <div class="data-row"><span>แนวต้านอ้างอิง (สูง 52 สัปดาห์)</span><span class="rv">$36.23</span></div>
+        <p style="font-size:.82rem;color:var(--fg-muted);margin:12px 0 0">เด้งแรงหลังงบดี ยังอยู่กลาง ๆ ของกรอบปี</p>
+      </div>
+      <div class="card">
+        <h3>CHTR · Charter <span class="chip up">≈+7%</span></h3>
+        <div class="data-row"><span>ราคาล่าสุด (≈20 พ.ย.)</span><span class="rv">≈ $134.55</span></div>
+        <div class="data-row"><span>แนวรับอ้างอิง (ต่ำ 52 สัปดาห์)</span><span class="rv">$101.11</span></div>
+        <div class="data-row"><span>แนวต้านอ้างอิง (สูง 52 สัปดาห์)</span><span class="rv">$254.11</span></div>
+        <p style="font-size:.82rem;color:var(--fg-muted);margin:12px 0 0">อยู่ใกล้ปลายล่างของกรอบปี ฟื้นสวนตลาด</p>
+      </div>
+      <div class="card">
+        <h3>AAPL · Apple <span class="chip up">+0.43%</span></h3>
+        <div class="data-row"><span>ราคาล่าสุด (≈17 พ.ย.)</span><span class="rv">≈ $351.91</span></div>
+        <div class="data-row"><span>แนวรับอ้างอิง (ต่ำ 52 สัปดาห์)</span><span class="rv">$243.42</span></div>
+        <div class="data-row"><span>แนวต้านอ้างอิง (สูง 52 สัปดาห์)</span><span class="rv">$359.37</span></div>
+        <p style="font-size:.82rem;color:var(--fg-muted);margin:12px 0 0">ใกล้จุดสูงสุดตลอดกาล (ปิดสูงสุด $356.27 เมื่อ 13 พ.ย.)</p>
+      </div>
+      <div class="card">
+        <h3>NVDA · Nvidia <span class="chip down">−3.91%</span></h3>
+        <div class="data-row"><span>ราคาล่าสุด (≈18 พ.ย.)</span><span class="rv">≈ $150.96</span></div>
+        <div class="data-row"><span>แนวรับอ้างอิง (บริเวณจุดต่ำรอบปี)</span><span class="rv">≈ $150</span></div>
+        <div class="data-row"><span>แนวต้านอ้างอิง (พีค ต.ค.)</span><span class="rv">≈ $239</span></div>
+        <p style="font-size:.82rem;color:var(--fg-muted);margin:12px 0 0">ลงจากพีคราว −29% ทำจุดต่ำรอบปีช่วงนี้ ผันผวนสูง</p>
+      </div>
+      <div class="card">
+        <h3>NTNX · Nutanix <span class="chip down">≈−16%</span></h3>
+        <div class="data-row"><span>ราคาล่าสุด (≈19 พ.ย.)</span><span class="rv">≈ $57.73</span></div>
+        <div class="data-row"><span>แนวรับอ้างอิง (ต่ำ 52 สัปดาห์)</span><span class="rv">$34.41</span></div>
+        <div class="data-row"><span>แนวต้านอ้างอิง (สูง 52 สัปดาห์)</span><span class="rv">$74.63</span></div>
+        <p style="font-size:.82rem;color:var(--fg-muted);margin:12px 0 0">ร่วงแรงหลังคาดการณ์อ่อน หลุดมากลางกรอบปี</p>
+      </div>
+    </div>
+    <p style="font-size:.72rem;color:var(--fg-faint);margin:12px 2px 0">ที่มา: stockanalysis / Wedbush / MarketChameleon / YCharts / Quiver — ค่าล่าสุดที่ตรวจได้ อาจคลาดเคลื่อน · ไม่ใช่คำแนะนำการลงทุน</p>
   </section>
 
   <section class="block">
